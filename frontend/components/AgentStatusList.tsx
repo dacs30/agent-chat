@@ -44,12 +44,12 @@ export default function AgentStatusList({ agents }: AgentStatusListProps) {
             key={agent.id}
             className={`flex items-center gap-3 rounded-lg border px-3 py-2 ${style}`}
           >
-            <Icon className="w-4 h-4 flex-shrink-0" />
+            <Icon className="w-4 h-4 shrink-0" />
             <div className="flex-1 min-w-0">
               <p className="text-sm font-medium capitalize truncate">{agent.role}</p>
               <p className="text-xs opacity-70 truncate">{agent.task}</p>
             </div>
-            <span className="text-xs flex-shrink-0">
+            <span className="text-xs shrink-0">
               {statusLabels[agent.status]}
               {agent.status === 'working' && (
                 <span className="inline-block w-1 h-1 bg-current rounded-full ml-1 animate-pulse" />

@@ -52,13 +52,13 @@ export default function ChatInput({ onSubmit, disabled, isStreaming, onCancel }:
         placeholder="Type a message..."
         rows={1}
         disabled={disabled}
-        className="flex-1 resize-none rounded-xl bg-gray-800 border border-gray-700 px-4 py-3 text-sm text-gray-100 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent disabled:opacity-50"
+        className="flex-1 resize-none rounded-xl bg-gray-800 border border-gray-700 px-4 py-3 text-sm text-gray-100 placeholder-gray-500 focus:outline-hidden focus:ring-2 focus:ring-blue-500 focus:border-transparent disabled:opacity-50"
       />
 
       {isStreaming ? (
         <button
           onClick={onCancel}
-          className="flex-shrink-0 rounded-xl bg-red-600 hover:bg-red-700 p-3 transition-colors"
+          className="shrink-0 rounded-xl bg-red-600 hover:bg-red-700 p-3 transition-colors"
           title="Cancel"
         >
           <X className="w-5 h-5" />
@@ -67,7 +67,7 @@ export default function ChatInput({ onSubmit, disabled, isStreaming, onCancel }:
         <button
           onClick={handleSubmit}
           disabled={!text.trim() || disabled}
-          className="flex-shrink-0 rounded-xl bg-blue-600 hover:bg-blue-700 disabled:opacity-50 disabled:hover:bg-blue-600 p-3 transition-colors"
+          className="shrink-0 rounded-xl bg-blue-600 hover:bg-blue-700 disabled:opacity-50 disabled:hover:bg-blue-600 p-3 transition-colors"
           title="Send"
         >
           <Send className="w-5 h-5" />
